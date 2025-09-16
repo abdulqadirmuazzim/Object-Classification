@@ -1,0 +1,117 @@
+/* App.css */
+:root {
+  /* Light Theme */
+  --bs-primary: #37efbe;
+  --bs-secondary: #e7f3f0;
+  --bs-body-bg: #f8fcfb;
+  --bs-body-color: #0d1b18;
+  --header-border: #e7f3f0;
+  --upload-area-bg: #ffffff;
+  --upload-area-border: #cfe7e1;
+  --dragover-bg: #37efbe1a;
+}
+
+[data-bs-theme="dark"] {
+  /* Dark Theme */
+  --bs-primary: #2bd1a9;
+  --bs-secondary: #1a2d29;
+  --bs-body-bg: #121f1c;
+  --bs-body-color: #e6f4f1;
+  --header-border: #1a2d29;
+  --upload-area-bg: #152622;
+  --upload-area-border: #1a2d29;
+  --dragover-bg: #2bd1a933;
+}
+
+/* Bootstrap overrides */
+body {
+  font-family: 'Manrope', 'Noto Sans', sans-serif;
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+  border-bottom: 1px solid var(--header-border) !important;
+  background-color: var(--bs-body-bg);
+}
+
+.logo-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--bs-primary);
+}
+
+.nav-link {
+  color: var(--bs-body-color) !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: var(--bs-primary) !important;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: #2bd1a9;
+  --bs-btn-hover-border-color: #2bd1a9;
+  --bs-btn-active-bg: #20c19c;
+  --bs-btn-active-border-color: #20c19c;
+  --bs-btn-disabled-bg: var(--bs-primary);
+  --bs-btn-disabled-border-color: var(--bs-primary);
+  --bs-btn-color: #0d1b18;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--bs-primary);
+  --bs-btn-border-color: var(--bs-primary);
+  --bs-btn-hover-bg: var(--bs-primary);
+  --bs-btn-hover-border-color: var(--bs-primary);
+  --bs-btn-hover-color: #0d1b18;
+  --bs-btn-active-bg: var(--bs-primary);
+  --bs-btn-active-border-color: var(--bs-primary);
+  --bs-btn-active-color: #0d1b18;
+  --bs-btn-disabled-color: var(--bs-primary);
+  --bs-btn-disabled-border-color: var(--bs-primary);
+}
+
+.upload-area {
+  border: 2px dashed var(--upload-area-border);
+  background-color: var(--upload-area-bg);
+  min-height: 300px;
+  transition: all 0.3s;
+}
+
+
+
+
+/* Upload area enhancements */
+.upload-area {
+  border: 2px dashed var(--upload-area-border);
+  background-color: var(--upload-area-bg);
+  min-height: 300px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  border-color: var(--bs-primary);
+}
+
+.upload-area.dragover {
+  background-color: var(--dragover-bg);
+  border-color: var(--bs-primary);
+  transform: scale(1.02);
+}
+
+.upload-icon {
+  color: var(--bs-primary);
+  transition: transform 0.3s;
+}
+
+.upload-area:hover .upload-icon {
+  transform: translateY(-5px);
+}
+
